@@ -1,0 +1,8 @@
+{
+  "name": "Remix: L\u0027Externe Recrutement",
+  "description": "Portail premium de recrutement de l\u0027équipe éditoriale et de la communauté L\u0027Externe (Algérie).",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
